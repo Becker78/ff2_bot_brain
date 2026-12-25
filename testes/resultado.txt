@@ -1,0 +1,210 @@
+SourcePawn Compiler 1.12.0.7267
+Copyright (c) 1997-2006 ITB CompuPhase
+Copyright (c) 2004-2024 AlliedModders LLC
+
+Code size:         991356 bytes
+Data size:         4043604 bytes
+Stack/heap size:      65536 bytes
+Total requirements: 5100496 bytes
+SP verifier exit = 0
+SourcePawn Compiler 1.12.0.7267
+Copyright (c) 1997-2006 ITB CompuPhase
+Copyright (c) 2004-2024 AlliedModders LLC
+
+Code size:         1252684 bytes
+Data size:         4057680 bytes
+Stack/heap size:      65536 bytes
+Total requirements: 5375900 bytes
+SourcePawn Compiler 1.12.0.7267
+Copyright (c) 1997-2006 ITB CompuPhase
+Copyright (c) 2004-2024 AlliedModders LLC
+
+Code size:         993388 bytes
+Data size:         4043808 bytes
+Stack/heap size:      65536 bytes
+Total requirements: 5102732 bytes
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Obstructed workshop runs: 16
+Full sentry cycle: investment, box pickups, metal from station, partial hit, level, weapon changes
+400
+4
+65
+10
+3
+1
+Assertions before BSP: 998
+180 at 300 deg/s, first aligned command (15 ms): 47
+Rocket: single combined command at sample 46
+Loadout rollback, rocket inputs, launch evidence and shovel interlocks OK
+Perception, markers, routes, burst evidence and support OK
+Repeated external yaw resets, aligned attack commands: 26
+Squad counts, bot eyes, search recovery, adds, traps, shield, cover and airblast OK
+Map end, stale timers/lives, roster, inventory isolation & owner checks OK
+Timers, revive cancellation, draw input, defensive stock RJ, prediction, cliff fallback & weighdown OK
+Directed fork, disconnected island, blocked edge, wide loop and 26 rejected plots OK
+Movement history, detour outcomes, normal jump suppression and deliberate risers OK
+OK assertions: 1912
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Obstructed workshop runs: 16
+Full sentry cycle: investment, box pickups, metal from station, partial hit, level, weapon changes
+400
+4
+65
+10
+3
+1
+Assertions before BSP: 998
+180 at 300 deg/s, first aligned command (15 ms): 47
+Rocket: single combined command at sample 46
+Loadout rollback, rocket inputs, launch evidence and shovel interlocks OK
+Perception, markers, routes, burst evidence and support OK
+Repeated external yaw resets, aligned attack commands: 26
+Squad counts, bot eyes, search recovery, adds, traps, shield, cover and airblast OK
+Map end, stale timers/lives, roster, inventory isolation & owner checks OK
+Timers, revive cancellation, draw input, defensive stock RJ, prediction, cliff fallback & weighdown OK
+Directed fork, disconnected island, blocked edge, wide loop and 26 rejected plots OK
+Movement history, detour outcomes, normal jump suppression and deliberate risers OK
+OK assertions: 1912
+NAV fixtures: accepted 1 valid, rejected 9 invalid
+map nodes edges pairs BFS A* false_positive false_negative status
+arena_granary.nav 421 1551 60 59 59 0 0 PASS
+arena_lumberyard.nav 1133 4781 162 149 149 0 0 PASS
+arena_badlands.nav 1335 6055 191 190 190 0 0 PASS
+arena_ravine.nav 978 4179 140 137 137 0 0 PASS
+vsh_2fortdesk_v8.nav 238 945 34 23 23 0 0 PASS
+arena_nucleus.nav 1619 6383 232 224 224 0 0 PASS
+vsh_distillery.nav 1204 5003 172 167 167 0 0 PASS
+vsh_nucleus.nav 1969 8011 282 276 276 0 0 PASS
+arena_sawmill.nav 2269 9661 324 313 313 0 0 PASS
+vsh_skirmish.nav 1561 6525 223 199 199 0 0 PASS
+vsh_tinyrock.nav 1195 5024 171 133 133 0 0 PASS
+PASS
+BSP sha256 faa77e4e6ed73642c66e5e259eb9a92a75a43dc358afc404e51b87808efaa44d
+maps/vsh_2fortdesk_v8.nav sha256 905ebe9f5348cd676d82683d92926c08f40abad320cabfa3e6f53b402ed82612
+hurt volumes 9 parented 8
+RED pit top -512.0 damage 5000
+RED spawns 42 distinct nearest areas 1
+item_ammopack_small count 20 max offset 0.974 HU reachable per RED spawn 14 to 14
+item_healthkit_small count 10 max offset 0.974 HU reachable per RED spawn 6 to 6
+BSP geometry and graph only. No physical movement or match simulated.
+OK nodes=238
+edges=945
+desk ammo=14
+desk kits=6
+results=000001111000001111111111
+paths=14
+world solids 803
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Assertions before BSP: 996
+Desk brush ramp traversals, both directions: 4
+Desk positions accepted: 48
+Desk routes matching all landing checks: 36
+Desk paths after movement: 12
+Desk side (negative/positive Y): -1
+Desk reached wrench position after gravity simulation: 24
+Desk engineer selected rise HU: 155
+Desk engineer traces: 46
+Desk heavy selected rise HU: 155
+Desk sniper selected rise HU: 93
+Book samples: 15
+Book blocked jumps: 15
+Book safe lower routes commanded: 15
+Desk: offset shaft, 48 HU hull, simulated impulse/brake, upper exit and landing OK
+OK assertions: 1483
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Assertions before BSP: 996
+Desk brush ramp traversals, both directions: 4
+Desk positions accepted: 48
+Desk routes matching all landing checks: 36
+Desk paths after movement: 12
+Desk side (negative/positive Y): -1
+Desk reached wrench position after gravity simulation: 24
+Desk engineer selected rise HU: 155
+Desk engineer traces: 46
+Desk heavy selected rise HU: 155
+Desk sniper selected rise HU: 93
+Book samples: 15
+Book blocked jumps: 15
+Book safe lower routes commanded: 15
+Desk: offset shaft, 48 HU hull, simulated impulse/brake, upper exit and landing OK
+OK assertions: 1483
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Assertions before BSP: 996
+Desk brush ramp traversals, both directions: 4
+Desk positions accepted: 48
+Desk routes matching all landing checks: 36
+Desk paths after movement: 12
+Desk side (negative/positive Y): 1
+Desk reached wrench position after gravity simulation: 24
+Desk engineer selected rise HU: 155
+Desk engineer traces: 43
+Desk heavy selected rise HU: 155
+Desk sniper selected rise HU: 62
+Book samples: 15
+Book blocked jumps: 15
+Book safe lower routes commanded: 15
+Desk: offset shaft, 48 HU hull, simulated impulse/brake, upper exit and landing OK
+OK assertions: 1483
+180 degree turn, first command at target (15 ms): 32
+Escapes increasing clearance from Hale: 8
+Assertions before BSP: 996
+Desk brush ramp traversals, both directions: 4
+Desk positions accepted: 48
+Desk routes matching all landing checks: 36
+Desk paths after movement: 12
+Desk side (negative/positive Y): 1
+Desk reached wrench position after gravity simulation: 24
+Desk engineer selected rise HU: 155
+Desk engineer traces: 43
+Desk heavy selected rise HU: 155
+Desk sniper selected rise HU: 62
+Book samples: 15
+Book blocked jumps: 15
+Book safe lower routes commanded: 15
+Desk: offset shaft, 48 HU hull, simulated impulse/brake, upper exit and landing OK
+OK assertions: 1483
+9979dff20e241e41eca38dd1748856e00fa1782e8e55dd87e49d2cf9cd4a5f4b  map/vsh_minegay_ff2.bsp
+world solids 1277
+Minegay door RED exits, 48 HU hull: 44
+Engineer end x/y, stair approach: 1216
+55
+Minegay 32 HU risers with duck+jump command: 9
+BLU barrier at x=2400: attack, damage tracking, timeout and no HP veto OK
+Minegay door RED exits, 48 HU hull: 44
+Engineer end x/y, stair approach: 1216
+55
+Minegay 32 HU risers with duck+jump command: 9
+BLU barrier at x=2400: attack, damage tracking, timeout and no HP veto OK
+e85e1eb37a47c00f7d01b225a4cb26bce47d1792e5417277d57a103497e60454  map/vsh_crevice_ff2.bsp
+world solids 926
+Crevice RED through both doors (48 HU): 32
+Crevice exterior sentry site selected: 32
+Crevice: 7 plate choices, hold, simulated departure, no early duck, failed pad reroute OK
+Crevice RED through both doors (48 HU): 32
+Crevice exterior sentry site selected: 32
+Crevice: 7 plate choices, hold, simulated departure, no early duck, failed pad reroute OK
+df2f91baa46b8a528e09b4155e8945cf4ac8de00e9c01d24ec86312348486fd1  map/vsh_military_area_ff2.bsp
+world solids 125
+Military (125 world solids, no NAV). Ticks / nodes / edges / peak growth traces / connected RED to BLU of 16
+249
+289
+1912
+108
+16
+Military assertions: 287
+Military (125 world solids, no NAV). Ticks / nodes / edges / peak growth traces / connected RED to BLU of 16
+249
+289
+1912
+108
+16
+Military assertions: 287
+Crevice approaches from multiple sides, actual rails on simulated flat floors: 140
+Crevice approaches from multiple sides, actual rails on simulated flat floors: 140
+Minegay checked. RED spawns 11 door HU 64 BLU shell HP 100
+Crevice checked. Paired pressure triggers and disabled launchers 7
